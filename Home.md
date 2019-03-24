@@ -1,0 +1,1 @@
+Here we can place internal documentation, useful resources that do not have a place in the `README` or in public documentation.
