@@ -11,3 +11,10 @@ Links relative to iOS Dev
 Useful links relating to CICD for iOS apps
 
 * https://dev.to/geojow/deploying-an-ios-app-with-travisci--testflight-1naa
+
+## Misc
+Uncategorized
+
+* https://stackoverflow.com/questions/43224835/regex-to-match-all-capital-and-underscore
+* https://stackoverflow.com/questions/336210/regular-expression-for-alphanumeric-and-underscores
+* https://www.hackingwithswift.com/articles/108/how-to-use-regular-expressions-in-swift
